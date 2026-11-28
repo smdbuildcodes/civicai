@@ -46,14 +46,14 @@
     client.auth.getSession().then(({ data, error }) => {
       if (error) return;
       if (data.session) {
-        const userName = data.session.user.user_metadata?.full_name || data.session.user.email;
-        setMessage(`You're signed in as ${userName}. Authentication is working.`, "success");
+        window.location.replace("../dashboard/dashboard.html");
       }
     });
 
     client.auth.onAuthStateChange((event, session) => {
       if (event === "SIGNED_IN" && session) {
-        setMessage(`Signed in successfully as ${session.user.email}.`, "success");
+        setMessage(`Signed in successfully as ${session.user.email}. Opening dashboard…`, "success");
+        window.location.assign("../dashboard/dashboard.html");
       }
     });
   }
@@ -100,7 +100,8 @@
       if (error) throw error;
 
       if (data.session) {
-        setMessage("Your account has been created and you're signed in.", "success");
+        setMessage("Your account has been created. Opening your dashboard…", "success");
+        window.location.assign("../dashboard/index.html");
       } else {
         setMessage("Account created. Check your email and click the confirmation link before signing in.", "success");
         form.reset();

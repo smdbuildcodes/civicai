@@ -27,7 +27,7 @@
     : null;
 
   const callbackUrl = `${window.location.origin}${window.location.pathname}`;
-  const dashboardUrl = window.CIVICAI_AUTH_REDIRECT_URL || "../civicai-dashboard/dashboard.html";
+  const dashboardUrl = window.CIVICAI_AUTH_REDIRECT_URL || "../dashboard/dashboard.html";
 
   toggleButton.addEventListener("click", () => {
     const show = passwordInput.type === "password";

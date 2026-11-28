@@ -7,9 +7,9 @@
 <aside class="sidebar" id="sidebar"><a class="brand" href="#">▥ Civic<span>AI</span></a><p class="nav-label">WORKSPACE</p>
 <nav><a class="active" href="#overview">▦　Overview</a><a href="#schemes">✧　Scheme matches <b>6</b></a><a href="#documents">▤　My documents</a><a href="#applications">▣　Applications</a><a href="#deadlines">◷　Deadline centre</a></nav>
 <p class="nav-label">YOUR TOOLS</p><nav><a href="#assistant">✳　AI assistant <i></i></a><a href="#scam">⬡　Scam detector</a></nav>
-<div class="side-bottom"><div class="help"><strong>Need a little help?</strong><p>Our assistant can guide you through any government service.</p><a href="#assistant">Ask CivicAI →</a></div><div class="user"><span class="avatar">SM</span><span><b>Samudra</b><small>Citizen account</small></span><span class="more">···</span></div></div></aside>
-<main><header class="topbar"><button id="menu" class="menu">☰</button><div class="crumb">Workspace　/　<strong id="pageName">Overview</strong></div><div class="top-right"><button id="notifications">♧</button><span class="avatar small">SM</span><b>Samudra</b></div></header>
-<div class="content" id="overview"><section class="welcome"><div><div class="eyebrow">● YOUR CITIZEN WORKSPACE</div><h1>Good evening, Samudra <em>✦</em></h1><p>Here's what's happening with your benefits and applications today.</p></div><button class="primary" id="ask">✳　Ask CivicAI　↗</button></section>
+<div class="side-bottom"><div class="help"><strong>Need a little help?</strong><p>Our assistant can guide you through any government service.</p><a href="#assistant">Ask CivicAI →</a></div><div class="user"><span class="avatar user-initials">U</span><span><b class="user-name">Loading…</b><small>Citizen account</small></span><span class="more">···</span></div></div></aside>
+<main><header class="topbar"><button id="menu" class="menu">☰</button><div class="crumb">Workspace　/　<strong id="pageName">Overview</strong></div><div class="top-right"><button id="notifications">♧</button><span class="avatar small user-initials">U</span><b class="top-user-name">Loading…</b></div></header>
+<div class="content" id="overview"><section class="welcome"><div><div class="eyebrow">● YOUR CITIZEN WORKSPACE</div><h1>Good evening, <span class="welcome-name">there</span> <em>✦</em></h1><p>Here's what's happening with your benefits and applications today.</p></div><button class="primary" id="ask">✳　Ask CivicAI　↗</button></section>
 <section class="stats">
 <article><label>Eligible schemes <span class="bubble purple">✧</span></label><strong>6</strong><small><b class="green">↑ 2 new</b> matches this month</small></article>
 <article><label>Documents verified <span class="bubble greenbg">✓</span></label><strong>8<small class="total">/10</small></strong><small><b class="green">80%</b> of your profile complete</small><div class="progress"><i style="width:80%"></i></div></article>
@@ -38,4 +38,7 @@
 <div class="security"><span>♢</span><div><b>Your data is protected</b><p>Your documents are stored securely. You control what you share and when.</p></div>✓</div></div></section>
 <footer>© 2026 CivicAI. An independent citizen assistance platform.<span><a href="#">Privacy</a><a href="#">Terms</a><a href="#">Help centre</a></span></footer></div></main>
 <div class="toast" id="toast"></div><div class="modal-bg" id="modal"><div class="modal"><button id="close">×</button><div class="modal-icon">✳</div><h2 id="modalTitle">CivicAI</h2><p id="modalText"></p><button class="primary" id="ok">Got it</button></div></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="../js/supabase-config.js"></script>
+<script src="js/auth-guard.js"></script>
 <script src="js/script.js"></script></body></html>
