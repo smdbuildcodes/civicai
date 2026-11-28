@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CivicAI — Citizen Dashboard</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Sora:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css"></head><body>
+<aside class="sidebar" id="sidebar"><a class="brand" href="#">▥ Civic<span>AI</span></a><p class="nav-label">WORKSPACE</p>
+<nav><a class="active" href="#overview">▦　Overview</a><a href="#schemes">✧　Scheme matches <b>6</b></a><a href="#documents">▤　My documents</a><a href="#applications">▣　Applications</a><a href="#deadlines">◷　Deadline centre</a></nav>
+<p class="nav-label">YOUR TOOLS</p><nav><a href="#assistant">✳　AI assistant <i></i></a><a href="#scam">⬡　Scam detector</a></nav>
+<div class="side-bottom"><div class="help"><strong>Need a little help?</strong><p>Our assistant can guide you through any government service.</p><a href="#assistant">Ask CivicAI →</a></div><div class="user"><span class="avatar">SM</span><span><b>Samudra</b><small>Citizen account</small></span><span class="more">···</span></div></div></aside>
+<main><header class="topbar"><button id="menu" class="menu">☰</button><div class="crumb">Workspace　/　<strong id="pageName">Overview</strong></div><div class="top-right"><button id="notifications">♧</button><span class="avatar small">SM</span><b>Samudra</b></div></header>
+<div class="content" id="overview"><section class="welcome"><div><div class="eyebrow">● YOUR CITIZEN WORKSPACE</div><h1>Good evening, Samudra <em>✦</em></h1><p>Here's what's happening with your benefits and applications today.</p></div><button class="primary" id="ask">✳　Ask CivicAI　↗</button></section>
+<section class="stats">
+<article><label>Eligible schemes <span class="bubble purple">✧</span></label><strong>6</strong><small><b class="green">↑ 2 new</b> matches this month</small></article>
+<article><label>Documents verified <span class="bubble greenbg">✓</span></label><strong>8<small class="total">/10</small></strong><small><b class="green">80%</b> of your profile complete</small><div class="progress"><i style="width:80%"></i></div></article>
+<article><label>Active applications <span class="bubble bluebg">▣</span></label><strong>2</strong><small><b class="blue">1 in review</b> · 1 draft</small></article>
+<article><label>Upcoming deadlines <span class="bubble orange">◷</span></label><strong>3</strong><small><b class="orange-text">Next in 5 days</b> · Don't miss out</small></article></section>
+<section class="columns"><div class="left">
+<section class="panel" id="schemes"><div class="panel-head"><div><label>PERSONALISED FOR YOU</label><h2>Your top scheme matches</h2><p>Based on your profile and eligibility.</p></div><a href="#all-schemes">View all →</a></div>
+<div class="scheme"><span class="scheme-icon saffron">₹</span><div class="scheme-info"><div><b>PM Kisan Samman Nidhi</b><span class="match">96% match</span></div><small>Ministry of Agriculture & Farmers Welfare</small><strong>₹6,000 <small>/ year</small></strong></div><button data-scheme="PM Kisan Samman Nidhi">↗</button></div>
+<div class="scheme"><span class="scheme-icon bluebg">⌂</span><div class="scheme-info"><div><b>Pradhan Mantri Awas Yojana</b><span class="match">89% match</span></div><small>Ministry of Housing and Urban Affairs</small><strong>Housing assistance</strong></div><button data-scheme="Pradhan Mantri Awas Yojana">↗</button></div>
+<div class="scheme"><span class="scheme-icon greenbg">✚</span><div class="scheme-info"><div><b>Ayushman Bharat — PM-JAY</b><span class="match">82% match</span></div><small>Ministry of Health & Family Welfare</small><strong>Up to ₹5 lakh <small>/ family / year</small></strong></div><button data-scheme="Ayushman Bharat — PM-JAY">↗</button></div>
+<div class="note">✧ Matches are illustrative demo data. Confirm eligibility on the official scheme portal.</div></section>
+<section class="panel" id="documents"><div class="panel-head"><div><label>YOUR SECURE VAULT</label><h2>Recent documents</h2><p>Your documents, verified and ready to use.</p></div><a href="#documents">Manage documents →</a></div>
+<div class="table-head"><span>DOCUMENT</span><span>LAST UPDATED</span><span>STATUS</span></div>
+<div class="doc-row"><div class="doc"><i class="pdf">PDF</i><span><b>Aadhaar Card</b><small>•••• •••• 4821</small></span></div><span>18 Nov 2026</span><span class="verified">● Verified</span></div>
+<div class="doc-row"><div class="doc"><i class="pdf">PDF</i><span><b>PAN Card</b><small>••••••••K</small></span></div><span>16 Nov 2026</span><span class="verified">● Verified</span></div>
+<div class="doc-row"><div class="doc"><i class="jpg">JPG</i><span><b>Residence Proof</b><small>Address document</small></span></div><span>12 Nov 2026</span><span class="review">● In review</span></div>
+<button class="upload" id="upload">＋ Upload a document</button><input type="file" id="file" hidden accept=".pdf,.jpg,.jpeg,.png"></section>
+</div><div class="right">
+<section class="assistant" id="assistant"><div class="assistant-top"><span class="orb">✳</span><span>● AI ASSISTANT ONLINE</span><button>···</button></div><h2>How can I help you today?</h2><p>Ask me anything about government schemes, documents or applications.</p>
+<div class="prompts"><button data-prompt="Which schemes can my family apply for?">Which schemes can my family apply for?　↗</button><button data-prompt="What documents do I need for a passport renewal?">What documents do I need for a passport renewal?　↗</button><button data-prompt="Help me check if a message is a scam.">Is this message a scam?　↗</button></div>
+<form id="chat"><input id="question" placeholder="Type your question..." aria-label="Type your question"><button>↑</button></form><small class="disclaimer">CivicAI can make mistakes. Verify important details.</small></section>
+<section class="panel deadlines" id="deadlines"><div class="panel-head"><div><label>STAY ON TRACK</label><h2>Upcoming deadlines</h2></div><a href="#deadlines">View all</a></div>
+<div class="deadline"><span class="date urgent"><b>02</b>DEC</span><span><b>Scholarship renewal</b><small>Post-Matric Scholarship</small></span><em>5 days</em></div>
+<div class="deadline"><span class="date"><b>10</b>DEC</span><span><b>Document submission</b><small>Income certificate</small></span><em>13 days</em></div>
+<div class="deadline"><span class="date"><b>18</b>DEC</span><span><b>Application closes</b><small>Housing assistance</small></span><em>21 days</em></div></section>
+<div class="security"><span>♢</span><div><b>Your data is protected</b><p>Your documents are stored securely. You control what you share and when.</p></div>✓</div></div></section>
+<footer>© 2026 CivicAI. An independent citizen assistance platform.<span><a href="#">Privacy</a><a href="#">Terms</a><a href="#">Help centre</a></span></footer></div></main>
+<div class="toast" id="toast"></div><div class="modal-bg" id="modal"><div class="modal"><button id="close">×</button><div class="modal-icon">✳</div><h2 id="modalTitle">CivicAI</h2><p id="modalText"></p><button class="primary" id="ok">Got it</button></div></div>
+<script src="js/script.js"></script></body></html>

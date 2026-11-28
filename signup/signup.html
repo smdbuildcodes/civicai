@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#2563eb">
+  <title>Create your account — CivicAI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Sora:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="layout">
+    <aside class="brand-panel">
+      <a class="brand" href="../index.html"><span class="mark">♢</span><span>Civic<span class="blue">AI</span></span></a>
+      <div class="intro">
+        <p class="eyebrow">YOUR RIGHTS. YOUR BENEFITS. SIMPLIFIED.</p>
+        <h1>Everything you're entitled to, <span class="blue">in one place.</span></h1>
+        <ul>
+          <li><b>✦</b>Personalised scheme matches with approval odds</li>
+          <li><b>✓</b>AI document verification with fraud detection</li>
+          <li><b>⌑</b>Encrypted vault — your data stays yours</li>
+        </ul>
+      </div>
+      <p class="disclaimer">CivicAI is independent and not affiliated with any government body.</p>
+    </aside>
+
+    <section class="form-panel">
+      <div class="form-wrap">
+        <a class="back" href="../index.html">← Back to home</a>
+        <div class="card">
+          <a class="mobile-brand brand" href="../index.html"><span class="mark">♢</span><span>Civic<span class="blue">AI</span></span></a>
+          <h2>Create your account</h2>
+          <p class="sub">Free forever for citizens. No card required.</p>
+
+          <button class="google" id="google" type="button">
+            <strong class="g">G</strong>Continue with Google
+          </button>
+          <div class="separator"><span></span><small>or use email</small><span></span></div>
+
+          <form id="signup" novalidate>
+            <div class="field">
+              <label for="name">Full name</label>
+              <input id="name" name="name" placeholder="Priya Sharma" autocomplete="name" required>
+              <small id="nameError" class="field-error"></small>
+            </div>
+            <div class="field">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required>
+              <small id="emailError" class="field-error"></small>
+            </div>
+            <div class="field">
+              <label for="password">Password</label>
+              <div class="password">
+                <input id="password" name="password" type="password" placeholder="At least 8 characters" autocomplete="new-password" required minlength="8">
+                <button id="toggle" type="button">Show</button>
+              </div>
+              <small id="passwordError" class="field-error"></small>
+            </div>
+            <button class="submit" id="submit" type="submit">Create account <span>→</span></button>
+            <p id="message" role="status" aria-live="polite"></p>
+          </form>
+
+          <p class="signin">Already have an account? <a href="../signin/signin.html">Sign in</a></p>
+        </div>
+        <p class="mobile-disclaimer">CivicAI is independent and not affiliated with any government body.</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Supabase JavaScript client (v2) -->
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <!-- Add your project URL and publishable/anon key in this file -->
+  <script src="js/supabase-config.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
